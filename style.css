@@ -66,13 +66,12 @@
     .day-number { display: grid; place-items: center; width: 42px; height: 42px; border-radius: 13px; color: white; background: var(--brand); font-weight: 800; }
     .day-heading h2 { margin: 0; font-size: 1.65rem; letter-spacing: -.03em; }
     .day-heading p { margin: 2px 0 0; color: var(--muted); }
-    .lesson { padding: 22px; margin: 14px 0; }
+    .lesson { padding: 22px; margin: 14px 0; display: flex; flex-direction: column; gap: 18px; }
     .lesson h3 { font-size: 1.18rem; margin-bottom: 5px; }
     .lesson .explain { color: var(--muted); margin: 0 0 16px; }
     .example-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
     .example-label { font-size: .74rem; text-transform: uppercase; letter-spacing: .1em; font-weight: 800; color: var(--muted); margin: 0 0 8px; }
-    pre {
-      margin: 0; padding: 16px; overflow-x: auto; border-radius: 12px;
+    pre {  border-radius: 12px;
       color: #e8edff; background: var(--code); font: 13px/1.65 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
       white-space: pre;
     }
@@ -92,7 +91,7 @@
     }
 
     button.copy:hover { background: var(--brand-dark); }
-    .tip { margin-top: 14px; padding: 12px 14px; background: var(--soft); border-left: 3px solid var(--brand); border-radius: 8px; font-size: .93rem; }
+    .tip { margin-top: 16px; padding: 12px 14px; background: var(--soft); border-left: 3px solid var(--brand); border-radius: 8px; font-size: .93rem; }
     .tag-list { display: flex; flex-wrap: wrap; gap: 7px; margin: 10px 0 0; }
     .tag-list code { background: #eef2f8; padding: 4px 8px; border-radius: 6px; color: #34415c; }
     .assignment { background: #f0f8f3; border: 1px solid #cde9d7; border-radius: 14px; padding: 18px; margin-top: 14px; }
@@ -108,11 +107,14 @@
 
 
     @media (max-width: 760px) {
-      .intro-grid, .example-grid { grid-template-columns: 1fr; 
-      width: 100svw; }
-      .lesson .example-grid div{width: 100%; }
+      .intro-grid, .example-grid { display: grid; grid-template-columns: 1fr; width: 100%; }
+      .example-grid div { width: 100%; }
       .hero { padding-top: 48px; }
       .topbar small { display: none; }
-      .lesson { padding: 16px; overflow:hidden;  width: 100svw; }
+      .lesson { padding: 16px;}
+      /* .lesson div, .lesson .preview {width: 100%; overflow:hidden; } */
       .day-heading h2 { font-size: 1.35rem; }
+      .tip {
+        margin-top: 20px;
+      }
     }
