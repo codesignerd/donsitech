@@ -106,9 +106,10 @@
     }
 
 
-    @media (min-width: 300px) and (max-width: 1024px) {
+    @media (min-width: 100px) and (max-width: 998px) {
       .intro-grid, .example-grid { display: grid; grid-template-columns: 1fr; width: 100%; }
-      .example-grid div { width: 100%; }
+      .example-grid div { width: 100%; overflow: hidden; }
+      .example-grid div pre { width: 100%; overflow-x: scroll; }
       .hero { padding-top: 48px; }
       .topbar small { display: none; }
       .lesson { padding: 16px;}
