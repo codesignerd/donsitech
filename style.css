@@ -106,7 +106,7 @@
     }
 
 
-    @media (max-width: 760px) {
+    @media (min-width: 300px) and (max-width: 1024px) {
       .intro-grid, .example-grid { display: grid; grid-template-columns: 1fr; width: 100%; }
       .example-grid div { width: 100%; }
       .hero { padding-top: 48px; }
