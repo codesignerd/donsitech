@@ -108,7 +108,9 @@
 
 
     @media (max-width: 760px) {
-      .intro-grid, .example-grid { grid-template-columns: 1fr; }
+      .intro-grid, .example-grid { grid-template-columns: 1fr; 
+      width: 100svw; }
+      .example-grid div{ max-width: 100%; }
       .hero { padding-top: 48px; }
       .topbar small { display: none; }
       .lesson { padding: 16px; }
