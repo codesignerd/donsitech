@@ -110,9 +110,9 @@
     @media (max-width: 760px) {
       .intro-grid, .example-grid { grid-template-columns: 1fr; 
       width: 100svw; }
-      .example-grid div{ max-width: 100%; }
+      .lesson .example-grid div{width: 100%; }
       .hero { padding-top: 48px; }
       .topbar small { display: none; }
-      .lesson { padding: 16px; }
+      .lesson { padding: 16px; overflow:hidden;  width: 100svw; }
       .day-heading h2 { font-size: 1.35rem; }
     }
