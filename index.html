@@ -194,26 +194,26 @@
           <div class="example-label">Copy-ready code</div>
           <pre>
             <code>
-              &lt;!-- Link to another website --&gt;
-              &lt;a href="https://www.wikipedia.org"
-                target="_blank"
-                rel="noopener"&gt;
-                Visit Wikipedia
-              &lt;/a&gt;
+                &lt;!-- Link to another website --&gt;
+                &lt;a href="https://www.wikipedia.org"
+                  target="_blank"
+                  rel="noopener"&gt;
+                  Visit Wikipedia
+                &lt;/a&gt;
 
-              &lt;!-- Link to a section on this page --&gt;
-              &lt;a href="#favourites"&gt;
-                Go to my favourites
-              &lt;/a&gt;
+                &lt;!-- Link to a section on this page --&gt;
+                &lt;a href="#favourites"&gt;
+                  Go to my favourites
+                &lt;/a&gt;
 
-              &lt;h2 id="favourites"&gt;My Favourites&lt;/h2&gt;
-              &lt;p&gt;I enjoy music, books and football.&lt;/p&gt;
+                &lt;h2 id="favourites"&gt;My Favourites&lt;/h2&gt;
+                &lt;p&gt;I enjoy music, books and football.&lt;/p&gt;
 
-              &lt;!-- Link from another page:
-                  about.html --&gt;
-              &lt;a href="index.html#favourites"&gt;
-                Open the favourites section
-              &lt;/a&gt;
+                &lt;!-- Link from another page:
+                    about.html --&gt;
+                &lt;a href="index.html#favourites"&gt;
+                  Open the favourites section
+                &lt;/a&gt;
             </code>
           </pre>
           <div class="copy-row"><button class="copy" data-copy="links">Copy code</button></div>
@@ -233,7 +233,7 @@
       <div class="tip"><strong>Modern best practice:</strong> use <code>id="favourites"</code> on the destination element and link to it with <code>href="#favourites"</code>. The older <code>name</code> attribute on an anchor is not the recommended approach for new HTML.</div>
     </section>
 
-    <!-- <div class="day-heading" id="day2">
+    <div class="day-heading" id="day2">
       <div class="day-number">02</div>
       <div><h2>Day 2 — Structuring web pages</h2><p>Semantic elements, tables, multimedia and forms.</p></div>
     </div>
@@ -244,33 +244,37 @@
       <div class="example-grid">
         <div>
           <div class="example-label">Copy-ready code</div>
-          <pre><code>&lt;header&gt;
-  &lt;h1&gt;My Student Website&lt;/h1&gt;
-  &lt;nav&gt;
-    &lt;a href="#home"&gt;Home&lt;/a&gt;
-    &lt;a href="#about"&gt;About&lt;/a&gt;
-  &lt;/nav&gt;
-&lt;/header&gt;
+          <pre>
+            <code>
+              &lt;header&gt;
+              &lt;h1&gt;My Student Website&lt;/h1&gt;
+              &lt;nav&gt;
+                &lt;a href="#home"&gt;Home&lt;/a&gt;
+                &lt;a href="#about"&gt;About&lt;/a&gt;
+              &lt;/nav&gt;
+              &lt;/header&gt;
 
-&lt;main id="home"&gt;
-  &lt;section id="about"&gt;
-    &lt;h2&gt;About Me&lt;/h2&gt;
-    &lt;p&gt;I am learning HTML.&lt;/p&gt;
-  &lt;/section&gt;
+              &lt;main id="home"&gt;
+                &lt;section id="about"&gt;
+                  &lt;h2&gt;About Me&lt;/h2&gt;
+                  &lt;p&gt;I am learning HTML.&lt;/p&gt;
+                &lt;/section&gt;
 
-  &lt;article&gt;
-    &lt;h2&gt;My First Post&lt;/h2&gt;
-    &lt;p&gt;Today I created a web page.&lt;/p&gt;
-  &lt;/article&gt;
+                &lt;article&gt;
+                  &lt;h2&gt;My First Post&lt;/h2&gt;
+                  &lt;p&gt;Today I created a web page.&lt;/p&gt;
+                &lt;/article&gt;
 
-  &lt;aside&gt;
-    &lt;p&gt;Extra information goes here.&lt;/p&gt;
-  &lt;/aside&gt;
-&lt;/main&gt;
+                &lt;aside&gt;
+                  &lt;p&gt;Extra information goes here.&lt;/p&gt;
+                &lt;/aside&gt;
+              &lt;/main&gt;
 
-&lt;footer&gt;
-  &lt;p&gt;Copyright 2026 My Website&lt;/p&gt;
-&lt;/footer&gt;</code></pre>
+              &lt;footer&gt;
+                &lt;p&gt;Copyright 2026 My Website&lt;/p&gt;
+              &lt;/footer&gt;
+            </code>
+          </pre>
           <div class="copy-row"><button class="copy" data-copy="semantic">Copy code</button></div>
         </div>
         <div>
@@ -295,33 +299,37 @@
       <div class="example-grid">
         <div>
           <div class="example-label">Copy-ready code</div>
-          <pre><code>&lt;table&gt;
-  &lt;thead&gt;
-    &lt;tr&gt;
-      &lt;th&gt;Name&lt;/th&gt;
-      &lt;th&gt;Subject&lt;/th&gt;
-      &lt;th&gt;Score&lt;/th&gt;
-    &lt;/tr&gt;
-  &lt;/thead&gt;
-  &lt;tbody&gt;
-    &lt;tr&gt;
-      &lt;td&gt;Ada&lt;/td&gt;
-      &lt;td&gt;HTML&lt;/td&gt;
-      &lt;td&gt;90&lt;/td&gt;
-    &lt;/tr&gt;
-    &lt;tr&gt;
-      &lt;td&gt;Sam&lt;/td&gt;
-      &lt;td&gt;CSS&lt;/td&gt;
-      &lt;td&gt;85&lt;/td&gt;
-    &lt;/tr&gt;
-  &lt;/tbody&gt;
-&lt;/table&gt;
+          <pre>
+            <code>
+              &lt;table&gt;
+              &lt;thead&gt;
+                &lt;tr&gt;
+                  &lt;th&gt;Name&lt;/th&gt;
+                  &lt;th&gt;Subject&lt;/th&gt;
+                  &lt;th&gt;Score&lt;/th&gt;
+                &lt;/tr&gt;
+              &lt;/thead&gt;
+              &lt;tbody&gt;
+                &lt;tr&gt;
+                  &lt;td&gt;Ada&lt;/td&gt;
+                  &lt;td&gt;HTML&lt;/td&gt;
+                  &lt;td&gt;90&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                  &lt;td&gt;Sam&lt;/td&gt;
+                  &lt;td&gt;CSS&lt;/td&gt;
+                  &lt;td&gt;85&lt;/td&gt;
+                &lt;/tr&gt;
+              &lt;/tbody&gt;
+            &lt;/table&gt;
 
-&lt;!-- Merge two columns --&gt;
-&lt;td colspan="2"&gt;Total: 175&lt;/td&gt;
+            &lt;!-- Merge two columns --&gt;
+            &lt;td colspan="2"&gt;Total: 175&lt;/td&gt;
 
-&lt;!-- Merge two rows --&gt;
-&lt;td rowspan="2"&gt;Present&lt;/td&gt;</code></pre>
+            &lt;!-- Merge two rows --&gt;
+            &lt;td rowspan="2"&gt;Present&lt;/td&gt;
+          </code>
+        </pre>
           <div class="copy-row"><button class="copy" data-copy="tables">Copy code</button></div>
         </div>
         <div>
@@ -345,27 +353,31 @@
       <div class="example-grid">
         <div>
           <div class="example-label">Copy-ready code</div>
-          <pre><code>&lt;h2&gt;Audio&lt;/h2&gt;
-&lt;audio controls&gt;
-  &lt;source src="audio/song.mp3"
-          type="audio/mpeg"&gt;
-  Your browser does not support audio.
-&lt;/audio&gt;
+          <pre>
+            <code>
+              &lt;h2&gt;Audio&lt;/h2&gt;
+              &lt;audio controls&gt;
+                &lt;source src="audio/song.mp3"
+                        type="audio/mp3"&gt;
+                Your browser does not support audio.
+              &lt;/audio&gt;
 
-&lt;h2&gt;Video&lt;/h2&gt;
-&lt;video controls width="400"&gt;
-  &lt;source src="videos/demo.mp4"
-          type="video/mp4"&gt;
-  Your browser does not support video.
-&lt;/video&gt;
+              &lt;h2&gt;Video&lt;/h2&gt;
+              &lt;video controls width="400"&gt;
+                &lt;source src="videos/demo.mp4"
+                        type="video/mp4"&gt;
+                Your browser does not support video.
+              &lt;/video&gt;
 
-&lt;h2&gt;Embedded page&lt;/h2&gt;
-&lt;iframe
-  src="https://example.com"
-  title="Example website"
-  width="400"
-  height="250"&gt;
-&lt;/iframe&gt;</code></pre>
+              &lt;h2&gt;Embedded page&lt;/h2&gt;
+              &lt;iframe
+                src="https://example.com"
+                title="Example website"
+                width="400"
+                height="250"&gt;
+              &lt;/iframe&gt;
+            </code>
+          </pre>
           <div class="copy-row"><button class="copy" data-copy="media">Copy code</button></div>
         </div>
         <div>
@@ -390,35 +402,39 @@
       <div class="example-grid">
         <div>
           <div class="example-label">Copy-ready code</div>
-          <pre><code>&lt;form action="#" method="post"&gt;
-  &lt;label for="fullname"&gt;Full name&lt;/label&gt;
-  &lt;input type="text" id="fullname"
-         name="fullname"&gt;
+          <pre>
+            <code>
+            &lt;form action="#" method="post"&gt;
+            &lt;label for="fullname"&gt;Full name&lt;/label&gt;
+            &lt;input type="text" id="fullname"
+                  name="fullname"&gt;
 
-  &lt;label for="email"&gt;Email&lt;/label&gt;
-  &lt;input type="email" id="email"
-         name="email"&gt;
+            &lt;label for="email"&gt;Email&lt;/label&gt;
+            &lt;input type="email" id="email"
+                  name="email"&gt;
 
-  &lt;label for="password"&gt;Password&lt;/label&gt;
-  &lt;input type="password" id="password"
-         name="password"&gt;
+            &lt;label for="password"&gt;Password&lt;/label&gt;
+            &lt;input type="password" id="password"
+                  name="password"&gt;
 
-  &lt;label for="birthday"&gt;Birthday&lt;/label&gt;
-  &lt;input type="date" id="birthday"
-         name="birthday"&gt;
+            &lt;label for="birthday"&gt;Birthday&lt;/label&gt;
+            &lt;input type="date" id="birthday"
+                  name="birthday"&gt;
 
-  &lt;label for="message"&gt;Message&lt;/label&gt;
-  &lt;textarea id="message" name="message"&gt;
-  &lt;/textarea&gt;
+            &lt;label for="message"&gt;Message&lt;/label&gt;
+            &lt;textarea id="message" name="message"&gt;
+            &lt;/textarea&gt;
 
-  &lt;label for="course"&gt;Choose a course&lt;/label&gt;
-  &lt;select id="course" name="course"&gt;
-    &lt;option&gt;HTML&lt;/option&gt;
-    &lt;option&gt;CSS&lt;/option&gt;
-  &lt;/select&gt;
+            &lt;label for="course"&gt;Choose a course&lt;/label&gt;
+            &lt;select id="course" name="course"&gt;
+              &lt;option&gt;HTML&lt;/option&gt;
+              &lt;option&gt;CSS&lt;/option&gt;
+            &lt;/select&gt;
 
-  &lt;button type="submit"&gt;Send&lt;/button&gt;
-&lt;/form&gt;</code></pre>
+            &lt;button type="submit"&gt;Send&lt;/button&gt;
+            &lt;/form&gt;
+            </code>
+        </pre>
           <div class="copy-row"><button class="copy" data-copy="forms">Copy code</button></div>
         </div>
         <div>
@@ -454,7 +470,7 @@
       <p><strong>Submission:</strong> submit the HTML file and any image or media files used in the project.</p>
     </div>
 
-    <div class="day-heading" id="day3">
+    <!-- <div class="day-heading" id="day3">
       <div class="day-number">03</div>
       <div><h2>Day 3 — Entities and mini projects</h2><p>Special characters and combining HTML elements to build useful pages.</p></div>
     </div>
@@ -465,13 +481,17 @@
       <div class="example-grid">
         <div>
           <div class="example-label">Copy-ready code</div>
-          <pre><code>&lt;p&gt;Less than: &amp;lt;&lt;/p&gt;
-&lt;p&gt;Greater than: &amp;gt;&lt;/p&gt;
-&lt;p&gt;Ampersand: &amp;amp;&lt;/p&gt;
-&lt;p&gt;Copyright: &amp;copy;&lt;/p&gt;
-&lt;p&gt;Registered: &amp;reg;&lt;/p&gt;
-&lt;p&gt;Degree: 25&amp;deg;C&lt;/p&gt;
-&lt;p&gt;Non-breaking space: Hello&amp;nbsp;World&lt;/p&gt;</code></pre>
+          <pre>
+            <code>
+              &lt;p&gt;Less than: &amp;lt;&lt;/p&gt;
+              &lt;p&gt;Greater than: &amp;gt;&lt;/p&gt;
+              &lt;p&gt;Ampersand: &amp;amp;&lt;/p&gt;
+              &lt;p&gt;Copyright: &amp;copy;&lt;/p&gt;
+              &lt;p&gt;Registered: &amp;reg;&lt;/p&gt;
+              &lt;p&gt;Degree: 25&amp;deg;C&lt;/p&gt;
+              &lt;p&gt;Non-breaking space: Hello&amp;nbsp;World&lt;/p&gt;
+            </code>
+          </pre>
           <div class="copy-row"><button class="copy" data-copy="entities">Copy code</button></div>
         </div>
         <div>
