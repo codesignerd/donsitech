@@ -121,14 +121,102 @@ const snippets = {
                       <button type="submit">Send</button>
                     </form>`,
               
-            entities: `<p>Less than: &lt;</p>
-                        <p>Greater than: &gt;</p>
-                        <p>Ampersand: &amp;</p>
-                        <p>Copyright: &copy;</p>
-                        <p>Registered: &reg;</p>
-                        <p>Degree: 25&deg;C</p>
-                        <p>Non-breaking space: Hello&nbsp;World</p>`,
-              
+            // ==================================================
+    // DAY 3 — NEW COPY-AND-PASTE SNIPPETS START HERE
+    // These entries support the new Day 3 lessons.
+    // ==================================================
+
+            entities: `<!-- Reserved characters -->
+                        <p>Less than: &lt; | Greater than: &gt;</p>
+                        <p>Ampersand: &amp; | Quote: &quot;</p>
+                        <p>Apostrophe: &apos;</p>
+
+                        <!-- Spaces -->
+                        <p>Hello&nbsp;World</p>
+                        <p>En space: A&ensp;B</p>
+                        <p>Em space: A&emsp;B</p>
+                        <p>Thin space: A&thinsp;B</p>
+
+                        <!-- Legal and currency symbols -->
+                        <p>&copy; &reg; &trade;</p>
+                        <p>&euro; &pound; &yen; &cent; &#8358;</p>
+
+                        <!-- Mathematics, arrows and punctuation -->
+                        <p>&plusmn; &times; &divide; &ne; &le; &ge;</p>
+                        <p>&larr; &rarr; &uarr; &darr;</p>
+                        <p>&deg; &hellip; &bull; &mdash; &ndash;</p>
+
+                        <!-- Numeric forms -->
+                        <p>Decimal: &#169; | Hexadecimal: &#xA9;</p>`,
+
+            figures: `<figure>
+                        <img src="https://picsum.photos/id/1018/500/280"
+                            alt="A mountain landscape" width="500">
+                        <figcaption>
+                          A mountain landscape at sunrise.
+                        </figcaption>
+                      </figure>`,
+
+            nbsp: `<p>Normal spaces: Donsitech IT Hub</p>
+                    <p>Non-breaking: Donsitech&nbsp;IT&nbsp;Hub</p>
+                    <p>Price: &#8358;&nbsp;5,000</p>`,
+
+            colours: `<p style="color: tomato;">Named colour</p>
+                      <p style="color: #3157d5;">HEX colour</p>
+                      <p style="color: rgb(22, 121, 75);">
+                        RGB colour
+                      </p>
+                      <p style="color: hsl(230, 65%, 50%);">
+                        HSL colour
+                      </p>
+                      <p style="background-color: rgba(49, 87, 213, 0.15);">
+                        RGBA background with transparency
+                      </p>`,
+
+            styles: `<h2 style="color: #3157d5; text-align: center;">
+                        Welcome to my page
+                      </h2>
+
+                      <p style="font-size: 18px; font-family: Arial, sans-serif;">
+                        This paragraph uses a different font and size.
+                      </p>
+
+                      <div style="background-color: #edf2ff;
+                                  border: 1px solid #3157d5;
+                                  padding: 16px; margin: 12px 0;">
+                        This box has a background, border and spacing.
+                      </div>`,
+
+            inputAttributes: `<form action="#" method="get">
+                                <label for="student-name">Name (5–10 characters)</label>
+                                <input type="text" id="student-name" name="studentName"
+                                      minlength="5" maxlength="10" required
+                                      placeholder="Enter your name">
+
+                                <label for="student-age">Age (16–60)</label>
+                                <input type="number" id="student-age" name="age"
+                                      min="16" max="60" required>
+
+                                <label for="student-email">Email</label>
+                                <input type="email" id="student-email" name="email"
+                                      placeholder="you@example.com" required>
+
+                                <label for="student-course">Course</label>
+                                <input type="text" id="student-course" value="HTML"
+                                      readonly>
+
+                                <label for="student-status">Account status</label>
+                                <input type="text" id="student-status" value="Pending"
+                                      disabled>
+
+                                <button type="submit">Submit form</button>
+                              </form>`,
+
+    // ==================================================
+    // DAY 3 — NEW SNIPPETS END HERE
+    // Everything below this point is existing code.
+    // ==================================================
+
             profile: `<!DOCTYPE html>
                         <html lang="en">
                         <head>

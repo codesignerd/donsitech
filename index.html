@@ -470,26 +470,41 @@
       <p><strong>Submission:</strong> submit the HTML file and any image or media files used in the project.</p>
     </div>
 
-    <!-- <div class="day-heading" id="day3">
+    <div class="day-heading" id="day3">
       <div class="day-number">03</div>
-      <div><h2>Day 3 — Entities and mini projects</h2><p>Special characters and combining HTML elements to build useful pages.</p></div>
+      <div><h2>Day 3 — HTML entities, figures, styles and forms</h2><p>Displaying special characters, adding captions, styling elements and controlling form inputs.</p></div>
     </div>
 
     <section class="lesson">
-      <h3>9. Special characters and HTML entities</h3>
-      <p class="explain">Some characters have a special meaning in HTML. Entities allow you to display those characters safely or show symbols that may be difficult to type.</p>
+      <h3>9. HTML character entities</h3>
+      <p class="explain">Character entities help us display reserved HTML characters and commonly used symbols. Most named entities start with an ampersand (&amp;) and end with a semicolon (;).</p>
       <div class="example-grid">
         <div>
           <div class="example-label">Copy-ready code</div>
           <pre>
             <code>
-              &lt;p&gt;Less than: &amp;lt;&lt;/p&gt;
-              &lt;p&gt;Greater than: &amp;gt;&lt;/p&gt;
-              &lt;p&gt;Ampersand: &amp;amp;&lt;/p&gt;
-              &lt;p&gt;Copyright: &amp;copy;&lt;/p&gt;
-              &lt;p&gt;Registered: &amp;reg;&lt;/p&gt;
-              &lt;p&gt;Degree: 25&amp;deg;C&lt;/p&gt;
-              &lt;p&gt;Non-breaking space: Hello&amp;nbsp;World&lt;/p&gt;
+              &lt;!-- Reserved characters --&gt;
+              &lt;p&gt;Less than: &amp;lt; | Greater than: &amp;gt;&lt;/p&gt;
+              &lt;p&gt;Ampersand: &amp;amp; | Quote: &amp;quot;&lt;/p&gt;
+              &lt;p&gt;Apostrophe: &amp;apos;&lt;/p&gt;
+
+              &lt;!-- Spaces --&gt;
+              &lt;p&gt;Hello&amp;nbsp;World&lt;/p&gt;
+              &lt;p&gt;En space: A&amp;ensp;B&lt;/p&gt;
+              &lt;p&gt;Em space: A&amp;emsp;B&lt;/p&gt;
+              &lt;p&gt;Thin space: A&amp;thinsp;B&lt;/p&gt;
+
+              &lt;!-- Legal and currency symbols --&gt;
+              &lt;p&gt;&amp;copy; &amp;reg; &amp;trade;&lt;/p&gt;
+              &lt;p&gt;&amp;euro; &amp;pound; &amp;yen; &amp;cent; &amp;#8358;&lt;/p&gt;
+
+              &lt;!-- Mathematics, arrows and punctuation --&gt;
+              &lt;p&gt;&amp;plusmn; &amp;times; &amp;divide; &amp;ne; &amp;le; &amp;ge;&lt;/p&gt;
+              &lt;p&gt;&amp;larr; &amp;rarr; &amp;uarr; &amp;darr;&lt;/p&gt;
+              &lt;p&gt;&amp;deg; &amp;hellip; &amp;bull; &amp;mdash; &amp;ndash;&lt;/p&gt;
+
+              &lt;!-- Numeric forms: decimal and hexadecimal --&gt;
+              &lt;p&gt;Decimal: &amp;#169; | Hexadecimal: &amp;#xA9;&lt;/p&gt;
             </code>
           </pre>
           <div class="copy-row"><button class="copy" data-copy="entities">Copy code</button></div>
@@ -497,70 +512,321 @@
         <div>
           <div class="example-label">Browser preview</div>
           <div class="preview">
-            <p>Less than: &lt;</p>
-            <p>Greater than: &gt;</p>
-            <p>Ampersand: &amp;</p>
-            <p>Copyright: &copy;</p>
-            <p>Registered: &reg;</p>
-            <p>Degree: 25&deg;C</p>
-            <p>Non-breaking space: Hello&nbsp;World</p>
+            <p>Less than: &lt; | Greater than: &gt;</p>
+            <p>Ampersand: &amp; | Quote: &quot; | Apostrophe: &apos;</p>
+            <p>Hello&nbsp;World</p>
+            <p>En space: A&ensp;B</p>
+            <p>Em space: A&emsp;B</p>
+            <p>Thin space: A&thinsp;B</p>
+            <p>&copy; &reg; &trade;</p>
+            <p>&euro; &pound; &yen; &cent; &#8358;</p>
+            <p>&plusmn; &times; &divide; &ne; &le; &ge;</p>
+            <p>&larr; &rarr; &uarr; &darr;</p>
+            <p>&deg; &hellip; &bull; &mdash; &ndash;</p>
+            <p>Decimal: &#169; | Hexadecimal: &#xA9;</p>
           </div>
         </div>
       </div>
-      <div class="tip"><strong>Explain:</strong> entities usually begin with <code>&amp;</code> and end with <code>;</code>. A non-breaking space keeps words together on the same line where possible.</div>
+      <div class="tip"><strong>Explain:</strong> named entities use names such as <code>&amp;copy;</code>. Numeric entities use a number, such as <code>&amp;#169;</code> (decimal) or <code>&amp;#xA9;</code> (hexadecimal). This is a useful selection of common entities, not a complete list of every Unicode character.</div>
     </section>
 
     <section class="lesson">
-      <h3>10. Mini project — Personal profile page</h3>
+      <h3>10. HTML figures and captions</h3>
+      <p class="explain">The <code>figure</code> element groups self-contained content, such as an image, diagram or code example. The <code>figcaption</code> element provides a caption that describes that content.</p>
+      <div class="example-grid">
+        <div>
+          <div class="example-label">Copy-ready code</div>
+          <pre>
+            <code>
+              &lt;figure&gt;
+                &lt;img src="https://picsum.photos/id/1018/500/280"
+                    alt="A mountain landscape" width="500"&gt;
+                &lt;figcaption&gt;
+                  A mountain landscape at sunrise.
+                &lt;/figcaption&gt;
+              &lt;/figure&gt;
+            </code>
+          </pre>
+          <div class="copy-row"><button class="copy" data-copy="figures">Copy code</button></div>
+        </div>
+        <div>
+          <div class="example-label">Browser preview</div>
+          <div class="preview">
+            <figure style="margin:0">
+              <img src="https://picsum.photos/id/1018/500/280" alt="A mountain landscape" width="500">
+              <figcaption style="text-align:center;margin-top:8px">A mountain landscape at sunrise.</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+      <div class="tip"><strong>Explain:</strong> use <code>figure</code> when the content belongs together as one item. A caption is optional, but when used it should be placed inside the figure.</div>
+    </section>
+
+    <section class="lesson">
+      <h3>11. Non-breaking spaces</h3>
+      <p class="explain">A normal space allows the browser to wrap text between words when needed. A non-breaking space (<code>&amp;nbsp;</code>) joins two pieces of text so the browser does not normally break the line at that space.</p>
+      <div class="example-grid">
+        <div>
+          <div class="example-label">Copy-ready code</div>
+          <pre>
+            <code>
+              &lt;p&gt;Normal spaces: Donsitech IT Hub&lt;/p&gt;
+              &lt;p&gt;Non-breaking: Donsitech&amp;nbsp;IT&amp;nbsp;Hub&lt;/p&gt;
+              &lt;p&gt;Price: &amp;#8358;&amp;nbsp;5,000&lt;/p&gt;
+            </code>
+          </pre>
+          <div class="copy-row"><button class="copy" data-copy="nbsp">Copy code</button></div>
+        </div>
+        <div>
+          <div class="example-label">Browser preview</div>
+          <div class="preview" style="width:220px">
+            <p>Normal spaces: Donsitech IT Hub</p>
+            <p>Non-breaking: Donsitech&nbsp;IT&nbsp;Hub</p>
+            <p>Price: &#8358;&nbsp;5,000</p>
+          </div>
+        </div>
+      </div>
+      <div class="tip"><strong>Explain:</strong> the preview is deliberately narrow. Resize the browser or change the text to observe how normal spaces can wrap while the words joined with <code>&amp;nbsp;</code> stay together where possible. Avoid using repeated non-breaking spaces to create page layout; CSS is better for spacing.</div>
+    </section>
+
+    <section class="lesson">
+      <h3>12. HTML colours</h3>
+      <p class="explain">Colours are applied to HTML elements using CSS. You can write CSS inside a <code>style</code> attribute or in a stylesheet. Common colour formats include named colours, HEX, RGB and HSL.</p>
+      <div class="example-grid">
+        <div>
+          <div class="example-label">Copy-ready code</div>
+          <pre>
+            <code>
+              &lt;p style="color: tomato;"&gt;Named colour&lt;/p&gt;
+              &lt;p style="color: #3157d5;"&gt;HEX colour&lt;/p&gt;
+              &lt;p style="color: rgb(22, 121, 75);"&gt;
+                RGB colour
+              &lt;/p&gt;
+              &lt;p style="color: hsl(230, 65%, 50%);"&gt;
+                HSL colour
+              &lt;/p&gt;
+              &lt;p style="background-color: rgba(49, 87, 213, 0.15);"&gt;
+                RGBA background with transparency
+              &lt;/p&gt;
+            </code>
+          </pre>
+          <div class="copy-row"><button class="copy" data-copy="colours">Copy code</button></div>
+        </div>
+        <div>
+          <div class="example-label">Browser preview</div>
+          <div class="preview">
+            <p style="color:tomato">Named colour — tomato</p>
+            <p style="color:#3157d5">HEX colour — #3157d5</p>
+            <p style="color:rgb(22,121,75)">RGB colour — rgb(22, 121, 75)</p>
+            <p style="color:hsl(230,65%,50%)">HSL colour — hsl(230, 65%, 50%)</p>
+            <p style="background-color:rgba(49,87,213,.15);padding:8px">RGBA background — includes transparency</p>
+          </div>
+        </div>
+      </div>
+      <div class="tip"><strong>Remember:</strong> HEX uses hexadecimal values such as <code>#3157d5</code>. RGB uses red, green and blue values. HSL uses hue, saturation and lightness. The “A” in RGBA means alpha (transparency).</div>
+    </section>
+
+    <section class="lesson">
+      <h3>13. HTML styles using the style attribute</h3>
+      <p class="explain">The <code>style</code> attribute lets you apply CSS directly to one HTML element. Each CSS declaration has a property and a value, separated by a colon. Separate multiple declarations with semicolons.</p>
+      <div class="example-grid">
+        <div>
+          <div class="example-label">Copy-ready code</div>
+          <pre>
+            <code>
+              &lt;h2 style="color: #3157d5; text-align: center;"&gt;
+                Welcome to my page
+              &lt;/h2&gt;
+
+              &lt;p style="font-size: 18px; font-family: Arial, sans-serif;"&gt;
+                This paragraph uses a different font and size.
+              &lt;/p&gt;
+
+              &lt;div style="background-color: #edf2ff;
+                          border: 1px solid #3157d5;
+                          padding: 16px; margin: 12px 0;"&gt;
+                This box has a background, border and spacing.
+              &lt;/div&gt;
+            </code>
+          </pre>
+          <div class="copy-row"><button class="copy" data-copy="styles">Copy code</button></div>
+        </div>
+        <div>
+          <div class="example-label">Browser preview</div>
+          <div class="preview">
+            <h2 style="color:#3157d5;text-align:center">Welcome to my page</h2>
+            <p style="font-size:18px;font-family:Arial,sans-serif">This paragraph uses a different font and size.</p>
+            <div style="background-color:#edf2ff;border:1px solid #3157d5;padding:16px;margin:12px 0">This box has a background, border and spacing.</div>
+          </div>
+        </div>
+      </div>
+      <div class="tip"><strong>Teach this:</strong> <code>color</code> changes text colour, <code>background-color</code> changes the background, <code>font-size</code> changes text size, <code>font-family</code> changes the typeface, <code>text-align</code> aligns text, <code>border</code> draws an edge, <code>padding</code> adds space inside, and <code>margin</code> adds space outside. Inline styles are useful for demonstrations; larger websites are easier to maintain with a separate CSS file.</div>
+    </section>
+
+    <section class="lesson">
+      <h3>14. HTML form and input attributes</h3>
+      <p class="explain">Attributes add extra information or rules to HTML elements. Form attributes control where and how form data is submitted. Input attributes describe a field, set its starting value, or add validation. Not every attribute works with every input type.</p>
+      <div>
+        <div class="example-label">Common input attributes</div>
+        <div class="preview">
+          <table>
+            <thead><tr><th>Attribute</th><th>What it does</th></tr></thead>
+            <tbody>
+              <tr><td><code>type</code></td><td>Sets the kind of input, such as text, email, number or date.</td></tr>
+              <tr><td><code>name</code></td><td>Provides the field name used when form data is submitted.</td></tr>
+              <tr><td><code>id</code></td><td>Gives the field a unique identifier; labels can connect to it.</td></tr>
+              <tr><td><code>value</code></td><td>Sets the field's initial value.</td></tr>
+              <tr><td><code>placeholder</code></td><td>Shows a short hint when the field is empty.</td></tr>
+              <tr><td><code>required</code></td><td>Requires the user to provide a value before normal form submission.</td></tr>
+              <tr><td><code>disabled</code></td><td>Prevents interaction; disabled controls are not submitted with the form.</td></tr>
+              <tr><td><code>readonly</code></td><td>Prevents editing; a readonly field can still be submitted.</td></tr>
+              <tr><td><code>autofocus</code></td><td>Requests that the browser focuses this field when the page loads.</td></tr>
+              <tr><td><code>autocomplete</code></td><td>Hints whether the browser may fill a value automatically.</td></tr>
+              <tr><td><code>minlength</code> / <code>maxlength</code></td><td>Set the minimum and maximum number of characters for supported text fields.</td></tr>
+              <tr><td><code>min</code> / <code>max</code></td><td>Set the lowest and highest allowed values for supported number/date inputs.</td></tr>
+              <tr><td><code>step</code></td><td>Sets the allowed step between values, often for number inputs.</td></tr>
+              <tr><td><code>pattern</code></td><td>Sets a regular-expression pattern that supported text fields must match.</td></tr>
+              <tr><td><code>multiple</code></td><td>Allows more than one value where supported, such as multiple email addresses or files.</td></tr>
+              <tr><td><code>accept</code></td><td>Suggests file types for a file input, such as <code>image/*</code> or <code>.pdf</code>.</td></tr>
+              <tr><td><code>checked</code></td><td>Makes a checkbox or radio option selected by default.</td></tr>
+              <tr><td><code>list</code></td><td>Connects an input to a <code>datalist</code> of suggested values.</td></tr>
+              <tr><td><code>size</code></td><td>Sets the visible width of supported text or select controls.</td></tr>
+              <tr><td><code>form</code></td><td>Associates a control with a form by that form's ID.</td></tr>
+              <tr><td><code>capture</code></td><td>Hints that a file input should use a device camera or microphone when available.</td></tr>
+              <tr><td><code>dirname</code></td><td>Submits the text direction of a supported input or textarea.</td></tr>
+              <tr><td><code>alt</code>, <code>src</code>, <code>width</code>, <code>height</code></td><td>Used with image-type inputs to provide alternative text, an image source and dimensions.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div>
+        <div class="example-label">Common form attributes</div>
+        <div class="preview">
+          <table>
+            <thead><tr><th>Attribute</th><th>What it does</th></tr></thead>
+            <tbody>
+              <tr><td><code>action</code></td><td>Specifies the URL that receives the submitted form data.</td></tr>
+              <tr><td><code>method</code></td><td>Sets how data is sent, commonly <code>get</code> or <code>post</code>.</td></tr>
+              <tr><td><code>enctype</code></td><td>Sets how form data is encoded; use <code>multipart/form-data</code> when uploading files.</td></tr>
+              <tr><td><code>target</code></td><td>Specifies where the response should open, such as the current or a new browsing context.</td></tr>
+              <tr><td><code>novalidate</code></td><td>Turns off the browser's built-in validation when the form is submitted.</td></tr>
+              <tr><td><code>autocomplete</code></td><td>Sets the default autocomplete behaviour for the form's fields.</td></tr>
+              <tr><td><code>formaction</code>, <code>formmethod</code>, <code>formenctype</code>, <code>formtarget</code>, <code>formnovalidate</code></td><td>Let a submit button override the matching form setting for that submission.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+      <div class="example-grid">
+        <div>
+          <div class="example-label">Copy-ready interactive form</div>
+          <pre>
+            <code>
+              &lt;form action="#" method="get"&gt;
+                &lt;label for="student-name"&gt;Name (5–10 characters)&lt;/label&gt;
+                &lt;input type="text" id="student-name" name="studentName"
+                      minlength="5" maxlength="10" required
+                      placeholder="Enter your name"&gt;
+
+                &lt;label for="student-age"&gt;Age (16–60)&lt;/label&gt;
+                &lt;input type="number" id="student-age" name="age"
+                      min="16" max="60" required&gt;
+
+                &lt;label for="student-email"&gt;Email&lt;/label&gt;
+                &lt;input type="email" id="student-email" name="email"
+                      placeholder="you@example.com" required&gt;
+
+                &lt;label for="student-course"&gt;Course&lt;/label&gt;
+                &lt;input type="text" id="student-course" value="HTML"
+                      readonly&gt;
+
+                &lt;label for="student-status"&gt;Account status&lt;/label&gt;
+                &lt;input type="text" id="student-status" value="Pending"
+                      disabled&gt;
+
+                &lt;button type="submit"&gt;Submit form&lt;/button&gt;
+              &lt;/form&gt;
+            </code>
+          </pre>
+          <div class="copy-row"><button class="copy" data-copy="inputAttributes">Copy code</button></div>
+        </div>
+        <div>
+          <div class="example-label">Try it in the browser</div>
+          <div class="preview">
+            <form action="#" method="get" onsubmit="event.preventDefault();document.getElementById('form-demo-result').textContent='Browser validation passed. This classroom demo does not send or save your data.'">
+              <label for="demo-student-name">Name (5–10 characters)</label><br>
+              <input type="text" id="demo-student-name" name="studentName" minlength="5" maxlength="10" required placeholder="Enter your name"><br>
+              <label for="demo-student-age">Age (16–60)</label><br>
+              <input type="number" id="demo-student-age" name="age" min="16" max="60" required><br>
+              <label for="demo-student-email">Email</label><br>
+              <input type="email" id="demo-student-email" name="email" placeholder="you@example.com" required><br>
+              <label for="demo-student-course">Course (read-only)</label><br>
+              <input type="text" id="demo-student-course" value="HTML" readonly><br>
+              <label for="demo-student-status">Account status (disabled)</label><br>
+              <input type="text" id="demo-student-status" value="Pending" disabled><br>
+              <button type="submit">Test form</button>
+              <p id="form-demo-result" class="note" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </div>
+      <div class="tip"><strong>Demonstrate:</strong> try submitting with an empty field, a name shorter than five characters, a name longer than ten characters, or an age outside 16–60. Notice that <code>readonly</code> can still be submitted, while <code>disabled</code> cannot. The preview is only a browser-validation demonstration; it does not send or save data. Attributes such as <code>min</code>, <code>max</code>, <code>pattern</code>, <code>accept</code> and <code>checked</code> apply only to suitable input types.</div>
+    </section>
+
+    <section class="lesson">
+      <h3>15. Mini project — Personal profile page</h3>
       <p class="explain">This combines headings, paragraphs, an image, lists, links and semantic sections into one small web page. Ask students to personalize the text and replace the image.</p>
       <div>
         <div class="example-label">Copy-ready complete HTML file</div>
-        <pre><code>&lt;!DOCTYPE html&gt;
-&lt;html lang="en"&gt;
-&lt;head&gt;
-  &lt;meta charset="UTF-8"&gt;
-  &lt;meta name="viewport"
-        content="width=device-width, initial-scale=1.0"&gt;
-  &lt;title&gt;My Profile&lt;/title&gt;
-&lt;/head&gt;
-&lt;body&gt;
-  &lt;header&gt;
-    &lt;h1&gt;Hello, I'm Alex!&lt;/h1&gt;
-    &lt;p&gt;Welcome to my personal page.&lt;/p&gt;
-  &lt;/header&gt;
+        <pre>
+          <code>
+            &lt;!DOCTYPE html&gt;
+              &lt;html lang="en"&gt;
+              &lt;head&gt;
+                &lt;meta charset="UTF-8"&gt;
+                &lt;meta name="viewport"
+                      content="width=device-width, initial-scale=1.0"&gt;
+                &lt;title&gt;My Profile&lt;/title&gt;
+              &lt;/head&gt;
+              &lt;body&gt;
+                &lt;header&gt;
+                  &lt;h1&gt;Hello, I'm Alex!&lt;/h1&gt;
+                  &lt;p&gt;Welcome to my personal page.&lt;/p&gt;
+                &lt;/header&gt;
 
-  &lt;main&gt;
-    &lt;section&gt;
-      &lt;h2&gt;About Me&lt;/h2&gt;
-      &lt;p&gt;I am a student learning how to build websites.&lt;/p&gt;
-      &lt;img src="https://picsum.photos/200"
-           alt="A sample profile image" width="200"&gt;
-    &lt;/section&gt;
+                &lt;main&gt;
+                  &lt;section&gt;
+                    &lt;h2&gt;About Me&lt;/h2&gt;
+                    &lt;p&gt;I am a student learning how to build websites.&lt;/p&gt;
+                    &lt;img src="https://picsum.photos/200"
+                        alt="A sample profile image" width="200"&gt;
+                  &lt;/section&gt;
 
-    &lt;section&gt;
-      &lt;h2&gt;My Hobbies&lt;/h2&gt;
-      &lt;ul&gt;
-        &lt;li&gt;Reading&lt;/li&gt;
-        &lt;li&gt;Music&lt;/li&gt;
-        &lt;li&gt;Football&lt;/li&gt;
-      &lt;/ul&gt;
-    &lt;/section&gt;
+                  &lt;section&gt;
+                    &lt;h2&gt;My Hobbies&lt;/h2&gt;
+                    &lt;ul&gt;
+                      &lt;li&gt;Reading&lt;/li&gt;
+                      &lt;li&gt;Music&lt;/li&gt;
+                      &lt;li&gt;Football&lt;/li&gt;
+                    &lt;/ul&gt;
+                  &lt;/section&gt;
 
-    &lt;section&gt;
-      &lt;h2&gt;My Goal&lt;/h2&gt;
-      &lt;p&gt;I want to become a web developer.&lt;/p&gt;
-      &lt;a href="https://developer.mozilla.org/"
-         target="_blank" rel="noopener"&gt;
-        Learn more about web development
-      &lt;/a&gt;
-    &lt;/section&gt;
-  &lt;/main&gt;
+                  &lt;section&gt;
+                    &lt;h2&gt;My Goal&lt;/h2&gt;
+                    &lt;p&gt;I want to become a web developer.&lt;/p&gt;
+                    &lt;a href="https://developer.mozilla.org/"
+                      target="_blank" rel="noopener"&gt;
+                      Learn more about web development
+                    &lt;/a&gt;
+                  &lt;/section&gt;
+                &lt;/main&gt;
 
-  &lt;footer&gt;
-    &lt;p&gt;&amp;copy; 2026 Alex's Profile&lt;/p&gt;
-  &lt;/footer&gt;
-&lt;/body&gt;
-&lt;/html&gt;</code></pre>
+                &lt;footer&gt;
+                  &lt;p&gt;&amp;copy; 2026 Alex's Profile&lt;/p&gt;
+                &lt;/footer&gt;
+              &lt;/body&gt;
+            &lt;/html&gt;
+          </code>
+        </pre>
         <div class="copy-row"><button class="copy" data-copy="profile">Copy complete file</button></div>
       </div>
       <div class="tip"><strong>Class activity:</strong> give students 10–15 minutes to replace the name, introduction, profile image, hobbies and goal. Then ask a few students to explain which tags they used.</div>
@@ -580,7 +846,8 @@
       <p>Students should be ready to explain their code during the next class.</p>
     </div>
 
-    <div class="day-heading" id="day4">
+
+    <!-- <div class="day-heading" id="day4">
       <div class="day-number">04</div>
       <div><h2>Day 4 — Student presentations</h2><p>Students demonstrate their personal projects and explain their HTML decisions.</p></div>
     </div>
