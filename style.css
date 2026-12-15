@@ -26,12 +26,21 @@
       font: 16px/1.65 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
     }
 
-    a { color: var(--brand); }
+   a {
+        /* color:var(--muted);s */
+        text-decoration: none;
+        display: inline-block;
+        padding: 4px 8px;
+}
+
+    nav a:hover {
+        color: var(--brand);
+    }
 
     .topbar {
       position: sticky; top: 0; z-index: 10;
       display: flex; align-items: center; justify-content: space-between;
-      gap: 16px; padding: 16px max(20px, calc((100% - 1160px)/2));
+      padding: 16px max(20px, calc((100% - 1160px)/2));
       background: rgba(255,255,255,.94); border-bottom: 1px solid var(--line);
       backdrop-filter: blur(12px);
     }
@@ -41,7 +50,7 @@
     .topbar small { color: var(--muted); }
 
     .hero {
-      color: white; padding: 64px 22px 58px;
+      color: white; padding: 65px 22px 58px;
       background: radial-gradient(circle at 85% 20%, #6685f1 0, transparent 32%), linear-gradient(125deg, #14234c, #3157d5);
     }
 
