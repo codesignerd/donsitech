@@ -24,8 +24,6 @@ body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 system-ui,
     text-decoration: none;
     display: inline-block;
     padding: 4px 6px;
-    font-size: 1.25rem;
-    font-weight: 500;
 }
 
 nav a:hover {
