@@ -1214,7 +1214,8 @@ function renderLessons(targetId, lessons) {
    ========================================================= */
 
 renderLessons("day1-lessons", day1Lessons);
-// renderLessons("day2-lessons", day2Lessons);
+renderLessons("day2-lessons", day2Lessons);
+renderLessons("day3-lessons", day3Lessons);
 
 
 /* =========================================================
