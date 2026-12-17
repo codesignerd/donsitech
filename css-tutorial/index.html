@@ -22,7 +22,13 @@
   <p class="eyebrow">LEARN CSS · PRACTISE · BUILD</p>
   <h1>Introduction to CSS</h1>
   <p>A practical guide to styling web pages. Study the code, copy examples into your project, and see what each CSS property does in the browser.</p>
-  <div class="pills"><span>Day 1 · Foundations</span><span>Day 2 · Styling</span><span>Day 3 · Layout</span><span>Day 4 · Effects</span><span>Day 5 · Responsive design</span></div>
+  <div class="pills">
+    <a href="#day1"><span>Day 1 · Foundations</span></a>
+    <a href="#day2"><span>Day 2 · Styling</span></a>
+    <a href="#day3"><span>Day 3 · Layout</span></a>
+    <a href="#day4"><span>Day 4 · Effects</span></a>
+    <a href="#day5"><span>Day 5 · Responsive design</span></a>
+  </div>
 </div></section>
 <main class="wrap">
   <section class="intro">
@@ -32,7 +38,13 @@
 ├── style.css
 └── script.js</pre><p>Create these three files in one folder. The HTML file links to the CSS stylesheet and JavaScript file.</p></article>
   </section>
-  <nav class="day-nav"><a class="active" href="#day1">Day 1</a><a href="#day2-note">Day 2</a><a href="#day3-note">Day 3</a><a href="#day4-note">Day 4</a><a href="#day5-note">Day 5</a></nav>
+  <nav class="day-nav">
+    <a class="active" href="#day1">Day 1 · Foundations</a>
+    <a href="#day2">Day 2 · Styling</a>
+    <a href="#day3">Day 3 · Layout</a>
+    <a href="#day4">Day 4 · Effects</a>
+    <a href="#day5">Day 5 · Responsive design</a>
+  </nav>
   <section class="day" id="day1">
     <div class="day-heading"><b>01</b><div><p class="eyebrow">CSS FOUNDATIONS</p><h2>Day 1 — Getting started with CSS</h2><p>Understand what CSS is and learn to style the basic parts of an HTML page.</p></div></div>
     <div id="day1-lessons" class="lessons"></div>
@@ -47,15 +59,23 @@
   <section class="day" id="day3"><div class="day-heading"><b>03</b><div><p class="eyebrow">CSS LAYOUT</p><h2>Day 3 — Arranging elements</h2><p>Learn how elements take up space and how to arrange them.</p></div></div><div id="day3-lessons" class="lessons"></div><section class="assignment"><h3>Day 3 assignment — Two-column layout</h3><ul><li>Create a header, navigation, main content and sidebar.</li><li>Use display and width properties.</li><li>Use Flexbox to align cards or links.</li><li>Experiment with positioning and overflow.</li><li>Check the layout at narrower widths.</li></ul></section></section>
  <!-- END DAY 3 -->
 
-  <!-- DAY 4 IS INTENTIONALLY HIDDEN. Remove the comment markers after Day 3.
+   <!-- DAY 4 IS INTENTIONALLY HIDDEN. Remove the comment markers after Day 3. -->
   <section class="day" id="day4"><div class="day-heading"><b>04</b><div><p class="eyebrow">SELECTORS AND VISUAL EFFECTS</p><h2>Day 4 — Interactive styling</h2><p>Target elements precisely and add simple visual effects.</p></div></div><div id="day4-lessons" class="lessons"></div><section class="assignment"><h3>Day 4 assignment — Product card</h3><ul><li>Use a pseudo-class for a hover effect.</li><li>Use a pseudo-element for a decorative detail.</li><li>Round the card corners and add a shadow.</li><li>Add a transition.</li><li>Try a simple transform or animation.</li></ul></section></section>
-  END DAY 4 -->
+  <!-- END DAY 4 -->
 
-  <!-- DAY 5 IS INTENTIONALLY HIDDEN. Remove the comment markers after Day 4.
+   <!-- DAY 5 IS INTENTIONALLY HIDDEN. Remove the comment markers after Day 4. -->
   <section class="day" id="day5"><div class="day-heading"><b>05</b><div><p class="eyebrow">RESPONSIVE DESIGN</p><h2>Day 5 — Responsive pages and components</h2><p>Make pages adapt to different screens and style useful website components.</p></div></div><div id="day5-lessons" class="lessons"></div><section class="assignment"><h3>Day 5 final project — Responsive personal website</h3><ul><li>Create a navigation bar, hero, about section and image gallery.</li><li>Style a contact form and footer.</li><li>Use a media query to adjust the layout on mobile.</li><li>Make images responsive.</li><li>Present the project and explain five CSS decisions.</li></ul></section></section>
-  END DAY 5 -->
+  <!-- END DAY 5  -->
 
-  <!-- <section class="panel reminders"><h2>Teaching reminders</h2><ul><li>Use Copilot or Emmet to reduce repetitive typing, but explain every suggestion.</li><li>Keep the class practical: explain, demonstrate, let students try, then review.</li><li>Invite online students to ask questions in chat and share their screens.</li><li>Teach students to test and understand properties instead of memorizing everything.</li></ul></section> -->
+  <section class="panel reminders">
+    <h2>Teaching reminders</h2>
+      <ul>
+        <li>Use Copilot and Vs Code Emmet to reduce repetitive typing, but review generated code.</li>
+        <li>Copy the examples in your code and test them in a browser.</li>
+        <li>Read one concept, understand it, then try it.</li>
+        <li>Do not rush through every styles and properties. Prioritize understanding first and practice.</li>
+      </ul>
+    </section>
 </main>
 <footer class="wrap footer"><p>Introduction to CSS · Practical beginner learning resource</p><p>Keep practising. Small changes help you understand how CSS works.</p></footer>
 <script src="script.js"></script>
